@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.11">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\01.Domain\App.Domain.Core\App.Domain.Core.csproj" />
+    <ProjectReference Include="..\..\01.Domain\App.Domain.Service\App.Domain.Service.csproj" />
+    <ProjectReference Include="..\..\02.Inferastracture\App.Inferastructure.RfCore\App.Inferastructure.RfCore.csproj" />
+  </ItemGroup>
+
+</Project>
