@@ -6,7 +6,6 @@ public interface IUserRepository
     Task<User> AddAsync(User user);
     Task UpdateAsync(User user);
     Task DeleteAsync(int id);
-    Task<bool> ValidateCredentialsAsync(string username, string password);
     Task UpdateBalanceAsync(int userId, decimal amount);
 }
 
